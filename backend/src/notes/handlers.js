@@ -20,6 +20,10 @@ import {
 
 let notes = loadNotes()
 
+export const getNotes = (req, res) => {
+  res.json(notes)
+}
+
 export const addNote = (req, res) => {
   notes = createNote(notes, req.body)
   saveNotes(notes)
